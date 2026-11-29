@@ -1,7 +1,7 @@
 # MyActuary
 
 <!-- site-summary:start -->
-<!-- This section is this project's card on https://mendus59.github.io and is copied there daily.
+<!-- This section is this project's card on https://patmendus.com and is copied there daily.
      Keep it true of what's on main: one plain-text summary line (max 160 characters), then 1-6 short bullets.
      See CLAUDE.md ("Site summary"). -->
 Build a personal actuarial life table from U.S. mortality data and evidence-based risk factors, entirely in your browser.
@@ -19,7 +19,7 @@ Build a personal actuarial life table from U.S. mortality data and evidence-base
 
 A private, client-side web app that builds a **personal actuarial life table**: year-by-year probabilities of death (qx), a survival curve, life expectancy, and a ranked list of the modifiable factors costing you the most years.
 
-**Live site:** https://mendus59.github.io/MyActuary/ (after GitHub Pages is enabled; see below)
+**Live site:** https://patmendus.com/MyActuary/ (after GitHub Pages is enabled; see below)
 
 ## How it works
 
