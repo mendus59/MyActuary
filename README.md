@@ -10,7 +10,7 @@ Build a personal actuarial life table from U.S. mortality data and evidence-base
 - Covers health and habits, medical history, family history and genetics, risky jobs and hobbies, driving, and life circumstances.
 - Shows your life expectancy, survival curve, chance of reaching milestone ages and an illustrative underwriting-style class.
 - Ranks the changeable factors costing you the most years by how much life expectancy you could gain.
-- Nothing leaves your browser: no backend, no analytics, and every network request is blocked.
+- Your answers never leave your browser: no backend, no tracking of personal data, and every network request is blocked.
 - Download a PDF report with the full methodology and 45 references, and load it later to pick up where you left off.
 <!-- site-summary:end -->
 
@@ -39,8 +39,9 @@ Full methodology and all 82 references are in the app (**Methodology**) and in t
 
 ## Privacy
 
-- Static site, no backend, no analytics, no external scripts or fonts (jsPDF is vendored in `vendor/`).
-- A Content Security Policy with `connect-src 'none'` blocks every network request from the page.
+- Static site, no backend, no tracking of personal data, no external scripts or fonts (jsPDF is vendored in `vendor/`).
+- The only outside request is a 1-pixel [GoatCounter](https://www.goatcounter.com/) image that adds one to an anonymous visit count (no cookies, nothing you enter).
+- A Content Security Policy with `connect-src 'none'` blocks every network request from the page (images are allowed only from the visit counter).
 - Answers are kept in `sessionStorage` (cleared when the tab closes) and can be wiped with **Clear my data**.
 - **Download PDF report** embeds the answers as base64 JSON in the PDF's Keywords metadata. **Load a saved report** reads them back so you can edit. Anyone with the PDF can read those answers.
 
