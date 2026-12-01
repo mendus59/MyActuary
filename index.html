@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Privacy: no network access at all (connect-src 'none'). Everything runs on this page. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <!-- Privacy: no network access (connect-src 'none'). Everything runs on this page. The one outside request is a
+       1-pixel GoatCounter image for an anonymous visit count; it carries nothing you enter. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://patmendus.goatcounter.com; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <title>MyActuary · Personal Life Table</title>
   <meta property="og:type" content="website">
@@ -15,7 +16,7 @@
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="800">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="description" content="Build a personal actuarial life table from published U.S. mortality data and evidence-based risk factors. Runs entirely in your browser; nothing is sent anywhere.">
+  <meta name="description" content="Build a personal actuarial life table from published U.S. mortality data and evidence-based risk factors. Runs entirely in your browser; your answers are never sent anywhere.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -48,7 +49,7 @@
           <button type="button" class="btn btn-ghost" id="resume" hidden>Resume where you left off</button>
         </div>
         <ul class="trust">
-          <li><strong>Private by design.</strong> No accounts, no analytics, no server. A browser security policy on this page blocks all network requests.</li>
+          <li><strong>Private by design.</strong> No accounts, no server, no tracking of personal data. A browser security policy on this page blocks every network request; the only thing that leaves is an anonymous visit count.</li>
           <li><strong>Saved only in this tab.</strong> Answers live in session storage and disappear when you close the tab. Export a PDF to keep them.</li>
           <li><strong>Cited.</strong> Every adjustment links to the study it comes from.</li>
         </ul>
@@ -113,5 +114,6 @@
   <script src="vendor/jspdf.umd.min.js"></script>
   <script src="vendor/jspdf.plugin.autotable.min.js"></script>
   <script type="module" src="js/app.js"></script>
+  <img src="https://patmendus.goatcounter.com/count?p=%2FMyActuary%2F" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">
 </body>
 </html>
